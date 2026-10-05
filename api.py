@@ -153,6 +153,7 @@ async def get_ingestion_status():
 
 @app.post("/api/query")
 async def query_knowledge_graph(request: QueryRequest):
+    print("CURRENT NEO4J URI IS:", os.getenv("NEO4J_URI"))
     try:
         response = nvidia_client.embeddings.create(
             input=request.question,
