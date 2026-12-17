@@ -16,5 +16,5 @@ NVIDIA_CHAT_MODEL: str = os.getenv(
 )
 NVIDIA_EMBEDDING_MODEL: str = os.getenv(
     "NVIDIA_EMBEDDING_MODEL", 
-    "nvidia/nemotron-3-embed-1b"
+    "nvidia/nemotron-3.5-embed-1b"
 )
