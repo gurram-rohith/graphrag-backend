@@ -1,1 +1,1 @@
-Live : https://graphrag-frontend-qyhv5eo1e-hackme2.vercel.app/
+Live : https://graphrag-frontend-nu.vercel.app/
